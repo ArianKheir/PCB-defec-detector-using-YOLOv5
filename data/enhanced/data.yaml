@@ -1,0 +1,1 @@
+# Auto-generated for template-aware compositespath: 'C:\Users\Lenovo\Desktop\PCB\data\enhanced'train: train/imagesval: val/imagestest: test/imagesnc: 6names: ["open", "short", "mousebite", "spur", "copper", "pin-hole"]

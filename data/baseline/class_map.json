@@ -1,0 +1,18 @@
+{
+  "deeppcb_id_to_name": {
+    "1": "open",
+    "2": "short",
+    "3": "mousebite",
+    "4": "spur",
+    "5": "copper",
+    "6": "pin-hole"
+  },
+  "yolo_names": [
+    "open",
+    "short",
+    "mousebite",
+    "spur",
+    "copper",
+    "pin-hole"
+  ]
+}

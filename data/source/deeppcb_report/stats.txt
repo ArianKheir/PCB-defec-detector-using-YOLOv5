@@ -1,0 +1,11 @@
+Total records (pairs): 1500
+Instances per class:
+  open        : 1942
+  short       : 1506
+  mousebite   : 1965
+  spur        : 1625
+  copper      : 1474
+  pin-hole    : 1501
+
+Objects per image:
+  mean=6.68, std=1.81, min=1, max=15

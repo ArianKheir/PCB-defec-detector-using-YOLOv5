@@ -1,0 +1,42 @@
+# --- Project-specific ---
+/yolo/                  # do not commit the local YOLO code checkout
+# If you use a different folder name, add it too, e.g.:
+# /yolov5/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.pyd
+*.egg-info/
+.eggs/
+.build/
+dist/
+pip-wheel-metadata/
+
+# --- Environments ---
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+*.env
+
+# --- Notebooks & caches ---
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Editors/OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
